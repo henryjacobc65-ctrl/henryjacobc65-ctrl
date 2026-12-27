@@ -87,7 +87,7 @@ I'm currently focusing on strengthening my programming fundamentals, database kn
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="./metrics.svg" alt="Henry's GitHub Metrics" width="100%">
+  <img src="./metrics.svg" width="100%" alt="GitHub Metrics"/>
 </p>
 
 ## 🔥 Contribution Streak
