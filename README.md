@@ -82,6 +82,21 @@ I'm currently focusing on strengthening my programming fundamentals, database kn
 
 - GitHub: "@henryjacobc65-ctrl" (https://github.com/henryjacobc65-ctrl)
 
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=henryjacobc65-ctrl&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=henryjacobc65-ctrl&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=henryjacobc65-ctrl&theme=tokyonight&hide_border=true" />
+</p>
+
 "Great things are built through consistent learning and practical effort."
 
 <!--
