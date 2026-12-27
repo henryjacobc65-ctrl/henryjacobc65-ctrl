@@ -87,8 +87,7 @@ I'm currently focusing on strengthening my programming fundamentals, database kn
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=henryjacobc65-ctrl&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=henryjacobc65-ctrl&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="./metrics.svg" alt="Henry's GitHub Metrics" width="100%">
 </p>
 
 ## 🔥 Contribution Streak
